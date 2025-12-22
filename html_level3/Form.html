@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form Tag</title>
+</head>
+<body>
+    <header>
+        <h1>HTML Form Tag</h1>
+        <nav> 
+            <a href="../html_level2/FirstPage.html">Home</a>
+            <a href="../html_level2/Portfolio.html">Portfolio</a>
+            <a href="table.html">Table</a>
+            <a href="Practice_question.htm">Form practice questions</a>
+        </nav>
+    </header>
+    <main>
+        <h2>HTML Form Example</h2>
+        <form action="login.js">
+            <div>
+            <label for="username"> username</label>
+            <input  type="text" placeholder="username" id="username" name="username" required>
+            </div>
+            <div>
+            <label for="password">password</label>
+            <input type="password" placeholder="password" id="password" name="password" required>
+            </div>
+            <div>
+            <label for="mobile">Mobile NO.</label>
+            <input type="number" placeholder=" Mobile Number" id="mobile" name="mobile" required>
+            </div>
+            <div>
+            <label for="email">Email</label>
+            <input type="email" placeholder="Email" id="email" name="email" required>
+            </div>
+            <div>
+            <label for="time">Birth time</label>
+            <input type="time" placeholder="Birth time" id="time" name="time" required>
+            </div>
+            <div>
+            <label for="date">Birth date</label>
+            <input type="date" placeholder="Birth date" id="date" name="date" required>
+            </div>
+            <div>
+            <label for="color">Favorite color</label>
+            <input type="color" placeholder="select your favorite color" id="color" name="color" required>
+            </div>
+            <div>
+                select your subjects:
+                <label for="math">math</label>                
+                <input type="checkbox" id="math" name="subjects" value="maths" required>
+                <label for="science">science</label>
+                <input type="checkbox" id="science" name="subjects" value="science" required>
+                <label for="english">english</label>
+                <input type="checkbox" id="english" name="subjects" value="english" required>
+            </div>
+            <div>
+                <label for="favorite"> your favorite foods</label>
+                <input type="radio" id="favorite" name="food" value="pizza" required>Pizza
+                <input type="radio" id="favorite" name="food" value="burger" required>Burger
+                <input type="radio" id="favorite" name="food" value="pasta" required>Pasta
+
+            </div>
+            <div>
+                select your country:
+                <select name="country" id="country">
+                    <option value="india">India</option>
+                    <option value="usa">USA</option>
+                    <option value="uk">UK</option>
+                    <option value="australia">Australia</option>
+                  
+                </select>
+            </div>
+            <div>
+                <label for="volume">Select Volume Level</label>
+                <input type="range" name="volume" id="volume" min="0" max="20" step="2" value="15">
+            </div>
+            <div>
+                <label for="textarea">Define your self</label>
+                <textarea id="textarea" name="textarea" rows="4" cols="20" placeholder="Describe yourself here..."></textarea>
+            </div>
+            <div>
+            <button type="button">Submit</button>
+            <button type="reset">Reset</button>
+            <input type="submit" value="Submit form">
+            </div>
+
+        </form>
+    </main>
+</body>
+</html>
